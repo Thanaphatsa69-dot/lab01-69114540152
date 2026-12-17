@@ -1,0 +1,5 @@
+pwd
+mkdir practice
+cd practice
+ls
+git status
